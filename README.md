@@ -26,6 +26,8 @@
 - 統計的推定（信頼区間の推定、比率の推定）
 - 正規性検定、外れ値検定
 - 回帰分析、相関分析
+- 共変量調整
+- ブートストラップ法
 - サンプルサイズ設計
 - 欠損データ処理とMICE型多重代入
 - 医学的・統計的な結果解釈
@@ -34,11 +36,13 @@
 ### 統計モデリング
 
 - 線形回帰・ロジスティック回帰
+- 分位点回帰
 - 事前感度分析、事後予測チェックを含むMCMCベイズ統計ワークフロー
 - 階層ベイズモデリング
 - 複雑標本デザインを考慮した解析
 - Elastic Netなどの正則化回帰による変数選択
 - 調査加重Gaussian GLM
+- 線形混合モデル
 
 ### 機械学習・多変量解析
 
@@ -158,6 +162,8 @@ Building on this R&D experience, I provide preprocessing, statistical analysis, 
 - Statistical estimation (confidence intervals and estimation of proportions)
 - Normality testing and outlier testing
 - Regression analysis and correlation analysis
+- Covariate adjustment
+- Bootstrap methods
 - Sample size design
 - Missing-data handling and MICE-style multiple imputation
 - Medical and statistical interpretation of results
@@ -166,15 +172,18 @@ Building on this R&D experience, I provide preprocessing, statistical analysis, 
 ### Statistical Modeling
 
 - Linear and logistic regression
+- Quantile regression
 - Bayesian statistical workflows using MCMC, including prior sensitivity analysis and posterior predictive checks
 - Hierarchical Bayesian modeling
 - Analysis accounting for complex survey designs
 - Variable selection with regularized regression, including Elastic Net
 - Survey-weighted Gaussian GLM
+- Linear mixed models
 
 ### Machine Learning and Multivariate Analysis
 
 - Classification and regression models with cross-validation
+- Random Forest, XGBoost, and LightGBM
 - Principal component analysis and clustering
 - AutoML and model comparison with PyCaret
 - Hyperparameter optimization with Optuna
@@ -190,11 +199,13 @@ Building on this R&D experience, I provide preprocessing, statistical analysis, 
 - Continuous integration with GitHub Actions
 - Technical reports in Japanese and English
 
-## 4. Four Featured Projects
+## 4. Independent Medical Statistics Projects
+
+The following four analyses were conducted independently using publicly available data.
 
 ### [Bayesian Dialysis Risk Analysis](https://github.com/Makoto-space/bayesian-dialysis-risk)
 
-A Bayesian logistic regression project estimating the risk of transition to dialysis in patients with chronic kidney disease, with emphasis on rare events and uncertainty in estimation.
+A Bayesian logistic regression project estimating the risk of transition to dialysis in patients with chronic kidney disease.
 
 **Methods:** prior sensitivity analysis · MCMC · stratified cross-validation · ROC-AUC · calibration · posterior predictive checks
 

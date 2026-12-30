@@ -6,6 +6,12 @@
 
 ## 🌐 [ポートフォリオサイトを見る →](https://makoto-space.github.io/)
 
+## 情報発信・SNS
+
+- [Zenn](https://zenn.dev/medstatspartner) — 統計解析・Pythonの技術記事
+- [note](https://note.com/medstats_partner) — 医療データ解析の実践事例と考察
+- [LinkedIn](https://www.linkedin.com/in/makoto-komori/) — 専門的な活動・情報発信
+
 ## 1. 名前・肩書
 
 **小森 誠（博士）**  
@@ -73,6 +79,13 @@
 
 **手法:** 事前感度分析 · MCMC · 層化交差検証 · ROC-AUC · Calibration · 事後予測チェック
 
+**関連記事**
+
+- [Zenn：MCMCベイズロジスティック回帰モデルの構築](https://zenn.dev/medstatspartner/articles/bayesian-logistic-regression-model-building)
+- [Zenn：MCMCベイズロジスティック回帰モデルを用いた性能評価](https://zenn.dev/medstatspartner/articles/bayesian-performance-evaluation)
+- [note：慢性腎疾患患者の透析移行リスクはどこまで予測できるのか？](https://note.com/medstats_partner/n/nc796904a8360)
+- [LinkedIn：慢性腎疾患患者の透析移行リスクは予測できるのか？](https://www.linkedin.com/feed/update/urn:li:activity:7543873533760819200/)
+
 ### [甲状腺がん再発リスクのベイズ解析](https://github.com/Makoto-space/bayesian-thyroid-cancer-recurrence-risk)
 
 甲状腺がん患者の再発リスクを推定した階層ベイズロジスティック回帰プロジェクトです。
@@ -84,6 +97,15 @@
 血液検査データを用いて肝疾患予測モデルを構築し、潜在的な生化学パターンを探索した機械学習・多変量解析プロジェクトです。
 
 **手法:** PyCaret · Extra Trees · Optuna · PCA · K-Meansクラスタリング · SHAP
+
+**関連記事**
+
+- [Zenn：PyCaret・Optuna・SHAPによるモデル選択・最適化・解釈](https://zenn.dev/medstatspartner/articles/liver-disease-prediction)
+- [Zenn：主成分分析とクラスタリングによる患者層別化](https://zenn.dev/medstatspartner/articles/disease-state-classification)
+- [note：血液検査データから肝疾患はどこまで予測できるのか？](https://note.com/medstats_partner/n/nfad5361243fc)
+- [note：血液検査データから患者群の特徴を探る](https://note.com/medstats_partner/n/n8a75e8214db7)
+- [LinkedIn：医療データの予測モデル開発](https://www.linkedin.com/feed/update/urn:li:activity:7541743638968434688/)
+- [LinkedIn：血液検査データから患者の病態の特徴を探索する](https://www.linkedin.com/feed/update/urn:li:activity:7539205674501726208/)
 
 ### [NHANES肝線維化解析](https://github.com/Makoto-space/statistical-analysis-using-CDC-blood-biochemical-markers)
 
@@ -141,6 +163,12 @@ NHANES公開データを用いて、複雑標本デザインと欠損データ�
 I work with medical, life-science, and public-health data, using Python for statistical analysis, Bayesian modeling, complex survey analysis, predictive modeling, visualization, and technical reporting in Japanese and English. I place particular emphasis on producing reproducible analytical deliverables that a third party can readily verify.
 
 ## 🌐 [View My Portfolio Website →](https://makoto-space.github.io/)
+
+## Technical Articles and Professional Profiles
+
+- [Zenn](https://zenn.dev/medstatspartner) — Technical articles on statistics and Python
+- [note](https://note.com/medstats_partner) — Applied medical data analysis and research insights
+- [LinkedIn](https://www.linkedin.com/in/makoto-komori/) — Professional activities and networking
 
 ## 1. Name and Professional Title
 
